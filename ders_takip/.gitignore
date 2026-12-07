@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+calisma_kayitlari.json
+.vscode/
